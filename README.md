@@ -1,71 +1,73 @@
-Character Manager — TP3 (Java Visual SIH-6406)
-
-Deskripsi
-Character Manager adalah aplikasi Java sederhana yang dibuat untuk menerapkan konsep Object-Oriented Programming (OOP). Program ini menggunakan enum CharacterType, constructor overloading, encapsulation melalui getter dan setter, atribut mana, serta method isAlive() untuk mengelola data karakter.
-
-Screenshot Output
-![TP3](tp3.png)
-
-Struktur Folder
+# Character Manager Sprint #2 — CharacterManager, Analytics & Object Reference
 
 ```text
-Project_CharacterManager
-├── README.md
-├── output-tp3.png
-└── src
-    ├── Main.java
-    └── com
-        └── unpri
-            └── charactermanager
-                └── model
-                    ├── Character.java
-                    └── CharacterType.java
+CharacterManagerNew/
+├── screenshots/
+│   ├── tp3.png
+│   └── tp5.png
+├── src/
+│   └── com/
+│       └── unpri/
+│           └── charactermanager/
+│               ├── model/
+│               │   ├── Character.java
+│               │   ├── CharacterManager.java
+│               │   └── CharacterType.java
+│               └── Main.java
+└── README.md
 ```
 
-Fitur yang Diimplementasikan
-Enum CharacterType
-Constructor Overloading
-Encapsulation (getter dan setter)
-Validasi level karakter
-Sistem mana
-Method isAlive()
-Simulasi level up karakter
-Override method toString()
+## A. CharacterManager & Object Reference
 
-Google Docs (Bagian D): [ISI_LINK_GOOGLE_DOCS](https://1drv.ms/w/c/3F04BCD0705D5ACD/IQADKbmABdrOT5O3FwvbyGRZAVrmOf9n6Q5jkHeE9KdBFQk?e=ZdVWFV)
+Fitur yang diimplementasikan:
+- Implementasi `equals()` pada class `Character` berdasarkan nama karakter.
+- Menolak penambahan karakter dengan nama duplikat.
+- Implementasi `addCharacter()`.
+- Implementasi `findByName()`.
+- Implementasi `removeCharacter()`.
+- Implementasi `getTotalCharacters()`.
+- Implementasi `getAllCharacters()` menggunakan defensive copy.
+- Eksperimen reference untuk membuktikan bahwa perubahan pada salinan daftar tidak memengaruhi daftar asli.
 
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## B. Analytics
 
-TP5 - Character Manager Enhancement
-Fitur yang Ditambahkan
+Fitur yang diimplementasikan:
+- Implementasi `getAverageLevel()` untuk menghitung rata-rata level karakter.
+- Mengembalikan nilai `0` jika daftar karakter kosong.
+- Implementasi `findByType()` untuk mencari karakter berdasarkan tipe.
 
-Implementasi method equals()
-Penolakan karakter dengan nama duplikat
-Implementasi findByName()
-Implementasi getAverageLevel()
-Implementasi findByType()
-Implementasi countByType()
+## C. Method Tambahan
 
-Screenshot Output TP5
+### `countByType(CharacterType type)`
+
+Method ini digunakan untuk menghitung jumlah karakter berdasarkan tipe tertentu. Method memeriksa setiap karakter dalam daftar dan menghitung karakter yang memiliki tipe sesuai dengan parameter.
+
+Contoh penggunaan:
+
+```java
+manager.countByType(CharacterType.WARRIOR);
+```
+
+Method ini mempermudah pengguna mengetahui jumlah karakter berdasarkan tipe tanpa harus menghitungnya secara manual.
+
+## Screenshot Output TP5
+
 ![TP5](screenshots/tp5.png)
 
 Screenshot menunjukkan:
+1. Penolakan karakter dengan nama duplikat.
+2. Pencarian karakter berdasarkan nama.
+3. Eksperimen reference menggunakan `getAllCharacters()`.
+4. Perhitungan rata-rata level karakter.
+5. Pencarian karakter berdasarkan tipe.
+6. Penghitungan jumlah karakter berdasarkan tipe.
 
-Penolakan karakter duplikat.
-Hasil pencarian karakter berdasarkan nama.
-Eksperimen reference menggunakan getAllCharacters().
-Perhitungan rata-rata level karakter.
-Pencarian karakter berdasarkan tipe.
-Penghitungan jumlah karakter berdasarkan tipe.
+## Dokumen Analisis (Bagian D)
 
-Fitur Tambahan (Bagian C)
-countByType(CharacterType type)
-Method ini digunakan untuk menghitung jumlah karakter berdasarkan tipe tertentu.
+[JavaVisual_TP05_253303621220_KarynNatashiaSiregar](https://docs.google.com/document/d/1KBUsDjcYzLAV61QZsEmRsLcQrm2trDU5/edit?usp=sharing&ouid=113216203787356568782&rtpof=true&sd=true)
 
-Contoh:
-manager.countByType(CharacterType.WARRIOR);
+## Identitas
 
-Google Docs (Bagian D): [TP5](https://ap.wps.com/cms/docs/d/cbCaivqT0qtFzBAz?platform=pc&refer=copylink)
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
+- **Nama Lengkap:** Karyn Natashia Siregar
+- **NIM:** 253303621220
 
