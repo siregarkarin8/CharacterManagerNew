@@ -69,26 +69,37 @@ Digunakan untuk membungkus daftar karakter sehingga pengguna dapat menggulir daf
 
 ## Wireframe Tampilan
 
-+------------------------------------------------------+
-|                    HEADER (NORTH)                    |
-|  Character Manager                  Tambah Karakter  |
-|  Total Karakter     Rata-rata Level                  |
-|  Level Tertinggi    Jumlah Role                       |
-+--------------------------------------+---------------+
-|                                      |               |
-|           CHARACTER LIST             |  LEGEND ROLE  |
-|                                      |               |
-|  [Character Card 1]                  |  WARRIOR      |
-|  [Character Card 2]                  |  MAGE         |
-|  [Character Card 3]                  |  ARCHER       |
-|  [Character Card 4]                  |  HEALER       |
-|  [Character Card ...]                |               |
-|                                      |               |
-|             JScrollPane              |               |
-+--------------------------------------+---------------+
-|                    STATUS BAR                        |
-|  Character Manager siap digunakan              v0.5 |
-+------------------------------------------------------+
+```
++--------------------------------------------------------------+
+|                         HEADER (NORTH)                       |
+|                                                              |
+|             Character Manager - Tambah Karakter              |
+|                                                              |
+|       Total Karakter       Rata-rata Level                   |
+|       Level Tertinggi      Jumlah Role                       |
++---------------------------------------------+----------------+
+|                                             |                |
+|              CHARACTER LIST                |   LEGEND ROLE  |
+|                                             |                |
+|  +--------------------------------------+   |   WARRIOR      |
+|  | Character Card 1                     |   |                |
+|  +--------------------------------------+   |   MAGE         |
+|  | Character Card 2                     |   |                |
+|  +--------------------------------------+   |   ARCHER       |
+|  | Character Card 3                     |   |                |
+|  +--------------------------------------+   |   HEALER       |
+|  | Character Card 4                     |   |                |
+|  +--------------------------------------+   |                |
+|  | Character Card ...                   |   |                |
+|  +--------------------------------------+   |                |
+|                                             |                |
+|                  JScrollPane                |                |
++---------------------------------------------+----------------+
+|                         STATUS BAR                           |
+|  Character Manager siap digunakan                       v0.5 |
++--------------------------------------------------------------+
+```
+
 
 ## Screenshot Implementasi
 1. ![Tampilan Ukuran Awal](screenshots/01-ukuran-awal.png)
